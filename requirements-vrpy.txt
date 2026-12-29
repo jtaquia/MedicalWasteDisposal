@@ -1,0 +1,5 @@
+-r requirements.txt
+vrpy==0.5.1
+cspy==1.0.4
+pulp>=2.8,<4
+networkx>=3,<4

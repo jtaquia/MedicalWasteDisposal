@@ -1,0 +1,20 @@
+test_csv_excel (test_modelo.TestModelo.test_csv_excel) ... ok
+test_datos_invalidos (test_modelo.TestModelo.test_datos_invalidos) ... ok
+test_eoq (test_modelo.TestModelo.test_eoq) ... ok
+test_inviable (test_modelo.TestModelo.test_inviable) ... ok
+test_maps_mock (test_modelo.TestModelo.test_maps_mock) ... ok
+test_poisson_gamma (test_modelo.TestModelo.test_poisson_gamma) ... ok
+test_politica (test_modelo.TestModelo.test_politica) ... ok
+test_rutas (test_modelo.TestModelo.test_rutas) ... ok
+test_vrpy_opcional (test_modelo.TestModelo.test_vrpy_opcional) ... INFO:vrpy.vrp:new upper bound : max num stops = 8
+  v4_deprecation(PULP_CBC_CMD_DEPRECATION_MSG, stacklevel=stacklevel)
+INFO:vrpy.vrp:iteration 0, 272.63
+INFO:vrpy.vrp:iteration 1, 272.63
+INFO:vrpy.vrp:iteration 2, 272.63
+INFO:vrpy.master_solve_pulp:total cost = 272.63938978869936
+ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 7.104s
+
+OK

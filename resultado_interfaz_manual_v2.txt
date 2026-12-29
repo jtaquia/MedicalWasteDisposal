@@ -1,0 +1,12 @@
+2026-12-29 11:49:04.135 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+AppTest: pantalla inicial y optimización sin excepciones
+Centros / depósitos: 6 / 2
+Generación media esperada: 1,100.0 kg/día
+Bloque simulado: 2,359.3 kg
+Camiones disponibles: 7
+Umbral de menor costo evaluado: 20.0 kg
+Costo simulado agregado: S/ 140,992.01
+Viajes equivalentes: 180
+Composición recomendada: 0 / 1 / 0
+Costo del bloque: S/ 1,800.34
+Utilización efectiva: 78.64%

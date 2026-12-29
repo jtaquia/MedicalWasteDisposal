@@ -1,0 +1,6 @@
+2026-12-29 11:48:02.106 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+AppTest · validación y transferencia al EOQ y MILP: correcto
+Media anterior: 1,100.0 kg/día → media calibrada: 325.2 kg/día
+Composición recomendada 1 / 0 / 0
+Costo del bloque S/ 649.58
+Utilización efectiva 33.41%
